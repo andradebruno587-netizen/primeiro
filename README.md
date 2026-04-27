@@ -1,1 +1,1 @@
-printf("olá mundo")
+imprimir("olá mundo")
