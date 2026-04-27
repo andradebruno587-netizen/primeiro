@@ -1,1 +1,1 @@
-print"olá mundo"
+printf("olá mundo")
